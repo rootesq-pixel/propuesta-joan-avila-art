@@ -298,3 +298,5 @@ h2.big em{font-style:italic}
 .sec{padding-top:clamp(70px,9vw,140px)}
 .hero__title{font-size:clamp(5.2rem,19.2vw,21rem)}
 @media (max-width:800px){.hero__title{font-size:clamp(5rem,29vw,14rem)}.hero__kicker{grid-column:1/-1;max-width:44vw;line-height:1.7}}
+/* Fix: keep the grave accent of À visible — extend the 2nd line's clip box upward without moving the text */
+.hero__title .ln:nth-child(2){padding-top:.4em;margin-top:-.32em}
